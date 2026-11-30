@@ -1,0 +1,43 @@
+=== Informacoes da instancia ===
+Arquivo: scattered/Y-n20-k9-r8.mtspds
+Deposito: (59.00, 44.00)
+Clientes: 19
+Estacoes: 6
+Caminhoes: 9
+Alcance das estacoes: 8
+Velocidade do drone: 0.50
+Drones por estacao: 2
+
+=== Clientes ao alcance de cada estacao ===
+Estacao 1:
+Estacao 2: 1, 16
+Estacao 3: 12
+Estacao 4: 3, 6, 15
+Estacao 5: 5
+Estacao 6: 4
+
+=== Atribuicoes dos drones ===
+
+=== Soma dos tempos de voo por estacao ===
+Estacao 1: 0.00
+Estacao 2: 0.00
+Estacao 3: 0.00
+Estacao 4: 0.00
+Estacao 5: 0.00
+Estacao 6: 0.00
+
+=== Rotas dos caminhoes ===
+No 0 representa o deposito, nos positivos representam clientes e nos negativos representam estacoes (por exemplo, -1 e a estacao 1).
+Caminhao 1: 0 -> 5 -> 17 -> 10 -> 0 | distancia: 121.89
+Caminhao 2: 0 -> 1 -> 16 -> 0 | distancia: 108.71
+Caminhao 3: 0 -> 18 -> 2 -> 9 -> 0 | distancia: 113.39
+Caminhao 4: 0 -> 15 -> 3 -> 6 -> 19 -> 0 | distancia: 120.76
+Caminhao 5: 0 -> 14 -> 4 -> 7 -> 0 | distancia: 99.33
+Caminhao 6: 0 -> 12 -> 13 -> 0 | distancia: 113.29
+Caminhao 7: 0 -> 11 -> 0 | distancia: 78.43
+Caminhao 8: 0 -> 8 -> 0 | distancia: 122.26
+
+Makespan inicial (heuristica): 124.79
+Makespan final: 122.26
+Melhora sobre a heuristica: 2.02%
+

@@ -1,0 +1,42 @@
+=== Informacoes da instancia ===
+Arquivo: clustered/X-n17-k7-r12.mtspds
+Deposito: (49.00, 53.00)
+Clientes: 16
+Estacoes: 6
+Caminhoes: 7
+Alcance das estacoes: 12
+Velocidade do drone: 0.50
+Drones por estacao: 1
+
+=== Clientes ao alcance de cada estacao ===
+Estacao 1: 5, 8, 11
+Estacao 2: 5, 8, 11
+Estacao 3: 2, 6, 14, 16
+Estacao 4: 4, 9, 12
+Estacao 5: 1
+Estacao 6: 3, 7, 10, 13, 15
+
+=== Atribuicoes dos drones ===
+Estacao 1 -> Cliente 8
+Estacao 2 -> Cliente 11
+
+=== Soma dos tempos de voo por estacao ===
+Estacao 1: 44.94
+Estacao 2: 44.34
+Estacao 3: 0.00
+Estacao 4: 0.00
+Estacao 5: 0.00
+Estacao 6: 0.00
+
+=== Rotas dos caminhoes ===
+No 0 representa o deposito, nos positivos representam clientes e nos negativos representam estacoes (por exemplo, -1 e a estacao 1).
+Caminhao 1: 0 -> 5 -> 0 | distancia: 115.38
+Caminhao 2: 0 -> 12 -> 9 -> 1 -> 4 -> 0 | distancia: 111.58
+Caminhao 3: 0 -> -2 -> -1 -> 0 | distancia: 113.97
+Caminhao 4: 0 -> 7 -> 13 -> 15 -> 10 -> 3 -> 0 | distancia: 84.86
+Caminhao 5: 0 -> 14 -> 16 -> 2 -> 6 -> 0 | distancia: 100.95
+
+Makespan inicial (heuristica): 191.60
+Makespan final: 115.38
+Melhora sobre a heuristica: 39.78%
+
