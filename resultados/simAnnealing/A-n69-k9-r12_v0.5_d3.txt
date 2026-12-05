@@ -1,0 +1,81 @@
+=== Informacoes da instancia ===
+Arquivo: scattered/A-n69-k9-r12.mtspds
+Deposito: (59.00, 44.00)
+Clientes: 68
+Estacoes: 6
+Caminhoes: 9
+Alcance das estacoes: 12
+Velocidade do drone: 0.50
+Drones por estacao: 3
+
+=== Clientes ao alcance de cada estacao ===
+Estacao 1: 8, 38, 39, 40, 59, 68
+Estacao 2: 1, 10, 16, 17, 32, 36, 37, 48, 50
+Estacao 3: 3, 6, 13, 15, 44, 51
+Estacao 4: 12, 22, 24, 29, 58, 66
+Estacao 5: 5, 26, 46, 52, 54, 57
+Estacao 6: 4, 27, 47, 55, 60, 65
+
+=== Atribuicoes dos drones ===
+Estacao 2 -> Cliente 36
+Estacao 3 -> Cliente 3
+Estacao 3 -> Cliente 51
+Estacao 3 -> Cliente 6
+Estacao 2 -> Cliente 48
+Estacao 6 -> Cliente 60
+Estacao 2 -> Cliente 17
+Estacao 1 -> Cliente 38
+Estacao 3 -> Cliente 44
+Estacao 1 -> Cliente 39
+Estacao 6 -> Cliente 27
+Estacao 6 -> Cliente 47
+Estacao 1 -> Cliente 68
+Estacao 5 -> Cliente 46
+Estacao 6 -> Cliente 55
+Estacao 5 -> Cliente 57
+Estacao 6 -> Cliente 4
+Estacao 2 -> Cliente 10
+Estacao 3 -> Cliente 13
+Estacao 5 -> Cliente 26
+Estacao 4 -> Cliente 12
+Estacao 1 -> Cliente 40
+Estacao 6 -> Cliente 65
+Estacao 5 -> Cliente 52
+Estacao 2 -> Cliente 50
+Estacao 4 -> Cliente 66
+Estacao 1 -> Cliente 8
+Estacao 1 -> Cliente 59
+Estacao 2 -> Cliente 16
+Estacao 2 -> Cliente 1
+Estacao 3 -> Cliente 15
+Estacao 4 -> Cliente 22
+Estacao 4 -> Cliente 29
+Estacao 5 -> Cliente 5
+Estacao 4 -> Cliente 58
+Estacao 5 -> Cliente 54
+Estacao 4 -> Cliente 24
+
+=== Soma dos tempos de voo por estacao ===
+Estacao 1: 226.83
+Estacao 2: 242.74
+Estacao 3: 154.39
+Estacao 4: 198.04
+Estacao 5: 213.21
+Estacao 6: 213.24
+
+=== Rotas dos caminhoes ===
+No 0 representa o deposito, nos positivos representam clientes e nos negativos representam estacoes (por exemplo, -1 e a estacao 1).
+Caminhao 1: 0 -> 43 -> 56 -> 62 -> 42 -> 14 -> 0 | distancia: 152.16
+Caminhao 2: 0 -> 28 -> 33 -> 9 -> 53 -> 18 -> 0 | distancia: 150.05
+Caminhao 3: 0 -> -4 -> -1 -> 20 -> 35 -> 0 | distancia: 151.51
+Caminhao 4: 0 -> 23 -> 30 -> 31 -> 64 -> 7 -> 0 | distancia: 138.06
+Caminhao 5: 0 -> 34 -> -5 -> 0 | distancia: 70.22
+Caminhao 6: 0 -> -2 -> 37 -> 32 -> 63 -> 11 -> 0 | distancia: 151.84
+Caminhao 7: 0 -> 2 -> 49 -> 61 -> 19 -> 0 | distancia: 151.39
+Caminhao 8: 0 -> 25 -> -6 -> 21 -> 67 -> 0 | distancia: 127.35
+Caminhao 9: 0 -> -3 -> 45 -> 41 -> 0 | distancia: 152.20
+
+Makespan inicial (heuristica): 180.03
+Makespan final: 152.20
+Melhora sobre a heuristica: 15.46%
+

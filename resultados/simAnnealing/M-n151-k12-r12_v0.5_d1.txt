@@ -1,0 +1,80 @@
+=== Informacoes da instancia ===
+Arquivo: scattered/M-n151-k12-r12.mtspds
+Deposito: (35.00, 35.00)
+Clientes: 150
+Estacoes: 6
+Caminhoes: 12
+Alcance das estacoes: 12
+Velocidade do drone: 0.50
+Drones por estacao: 1
+
+=== Clientes ao alcance de cada estacao ===
+Estacao 1: 7, 8, 18, 19, 45, 46, 47, 48, 82, 83, 106, 114, 123, 124, 125
+Estacao 2: 5, 6, 16, 17, 37, 44, 59, 60, 61, 84, 85, 91, 92, 93, 94, 95, 96, 97, 98, 99, 100, 104, 113, 117, 118, 119, 141, 147
+Estacao 3: 1, 10, 20, 30, 31, 32, 62, 69, 70, 88, 90, 101, 108, 122, 127, 128, 131, 132, 148
+Estacao 4: 2, 13, 21, 22, 40, 41, 57, 58, 72, 73, 74, 75, 87, 105, 110, 115, 133, 137, 144, 145
+Estacao 5: 3, 12, 24, 26, 29, 50, 54, 68, 76, 77, 79, 80, 102, 109, 111, 116, 121, 129, 130, 134, 138, 149, 150
+Estacao 6: 9, 33, 34, 35, 51, 71, 78, 81, 103, 120, 129, 135, 136
+
+=== Atribuicoes dos drones ===
+Estacao 5 -> Cliente 3
+Estacao 3 -> Cliente 30
+Estacao 6 -> Cliente 35
+Estacao 5 -> Cliente 150
+Estacao 5 -> Cliente 29
+Estacao 6 -> Cliente 9
+Estacao 2 -> Cliente 98
+Estacao 3 -> Cliente 32
+Estacao 6 -> Cliente 81
+Estacao 1 -> Cliente 82
+Estacao 2 -> Cliente 100
+Estacao 2 -> Cliente 91
+Estacao 4 -> Cliente 72
+Estacao 2 -> Cliente 96
+Estacao 1 -> Cliente 7
+Estacao 1 -> Cliente 83
+Estacao 5 -> Cliente 54
+Estacao 3 -> Cliente 70
+Estacao 3 -> Cliente 90
+Estacao 4 -> Cliente 73
+Estacao 2 -> Cliente 61
+Estacao 4 -> Cliente 75
+Estacao 4 -> Cliente 2
+Estacao 3 -> Cliente 31
+Estacao 2 -> Cliente 93
+Estacao 2 -> Cliente 85
+Estacao 6 -> Cliente 135
+Estacao 1 -> Cliente 114
+Estacao 2 -> Cliente 60
+Estacao 5 -> Cliente 12
+Estacao 6 -> Cliente 78
+Estacao 1 -> Cliente 124
+Estacao 4 -> Cliente 137
+
+=== Soma dos tempos de voo por estacao ===
+Estacao 1: 142.12
+Estacao 2: 170.80
+Estacao 3: 145.26
+Estacao 4: 149.15
+Estacao 5: 141.42
+Estacao 6: 120.71
+
+=== Rotas dos caminhoes ===
+No 0 representa o deposito, nos positivos representam clientes e nos negativos representam estacoes (por exemplo, -1 e a estacao 1).
+Caminhao 1: 0 -> -3 -> 49 -> 11 -> 88 -> 148 -> 51 -> 77 -> 109 -> 4 -> 139 -> 39 -> 56 -> 0 | distancia: 194.68
+Caminhao 2: 0 -> 147 -> -2 -> 44 -> 119 -> 8 -> 146 -> 149 -> 138 -> 58 -> 21 -> 57 -> 142 -> 13 -> 0 | distancia: 194.40
+Caminhao 3: 0 -> 116 -> 120 -> 65 -> 131 -> 128 -> 71 -> 34 -> 33 -> 68 -> 24 -> 110 -> 0 | distancia: 193.89
+Caminhao 4: 0 -> 105 -> 80 -> 111 -> 136 -> 66 -> 20 -> 25 -> 55 -> 0 | distancia: 180.91
+Caminhao 5: 0 -> 53 -> 26 -> 84 -> 16 -> 5 -> 42 -> 140 -> 37 -> 99 -> 15 -> 40 -> 0 | distancia: 192.14
+Caminhao 6: 0 -> -5 -> 76 -> 102 -> -6 -> 103 -> 1 -> 134 -> 121 -> 130 -> 67 -> 0 | distancia: 192.16
+Caminhao 7: 0 -> -4 -> 6 -> 97 -> 64 -> 126 -> 107 -> 52 -> 104 -> 112 -> 0 | distancia: 186.64
+Caminhao 8: 0 -> 28 -> 101 -> 69 -> 50 -> 79 -> 129 -> 41 -> 23 -> 0 | distancia: 141.12
+Caminhao 9: 0 -> 46 -> 36 -> 125 -> 17 -> 113 -> 45 -> 106 -> 62 -> 48 -> 123 -> 127 -> 132 -> 0 | distancia: 179.86
+Caminhao 10: 0 -> 115 -> 144 -> 18 -> 118 -> 47 -> 14 -> 145 -> 74 -> 22 -> 133 -> 0 | distancia: 193.97
+Caminhao 11: 0 -> 89 -> 94 -> 117 -> -1 -> 19 -> 63 -> 10 -> 108 -> 143 -> 87 -> 0 | distancia: 185.52
+Caminhao 12: 0 -> 27 -> 122 -> 95 -> 59 -> 92 -> 86 -> 38 -> 43 -> 141 -> 0 | distancia: 166.24
+
+Makespan inicial (heuristica): 900.40
+Makespan final: 194.68
+Melhora sobre a heuristica: 78.38%
+

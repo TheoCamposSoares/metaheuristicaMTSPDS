@@ -1,0 +1,99 @@
+=== Informacoes da instancia ===
+Arquivo: clustered/M-n121-k7-r16.mtspds
+Deposito: (10.00, 45.00)
+Clientes: 120
+Estacoes: 6
+Caminhoes: 7
+Alcance das estacoes: 16
+Velocidade do drone: 0.50
+Drones por estacao: 1
+
+=== Clientes ao alcance de cada estacao ===
+Estacao 1: 18, 81, 82, 83, 84, 85, 86, 87, 88, 89, 90, 91, 92, 93, 94, 95, 96, 97, 98, 99, 100, 101, 102, 103, 104, 105, 106, 107, 108, 109, 110, 111, 112, 113, 114, 115, 116, 117, 118, 119, 120
+Estacao 2: 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15
+Estacao 3: 67, 68, 69, 70, 71, 72, 73, 74, 75, 76, 77, 78, 79, 80
+Estacao 4: 16, 17, 19, 20, 21, 22, 23, 24, 25, 26, 27, 28, 29, 30, 31, 32, 33, 34, 35, 36
+Estacao 5: 52, 53, 54, 55, 56, 57, 58, 59, 60, 61, 62, 63, 64, 65, 66
+Estacao 6: 37, 38, 39, 40, 41, 42, 43, 44, 45, 46, 47, 48, 49, 50, 51
+
+=== Atribuicoes dos drones ===
+Estacao 2 -> Cliente 6
+Estacao 2 -> Cliente 2
+Estacao 5 -> Cliente 53
+Estacao 5 -> Cliente 61
+Estacao 6 -> Cliente 49
+Estacao 1 -> Cliente 95
+Estacao 3 -> Cliente 72
+Estacao 4 -> Cliente 32
+Estacao 1 -> Cliente 92
+Estacao 2 -> Cliente 5
+Estacao 4 -> Cliente 31
+Estacao 1 -> Cliente 101
+Estacao 6 -> Cliente 38
+Estacao 6 -> Cliente 41
+Estacao 3 -> Cliente 69
+Estacao 6 -> Cliente 39
+Estacao 1 -> Cliente 100
+Estacao 6 -> Cliente 40
+Estacao 3 -> Cliente 77
+Estacao 5 -> Cliente 56
+Estacao 6 -> Cliente 48
+Estacao 4 -> Cliente 26
+Estacao 2 -> Cliente 3
+Estacao 2 -> Cliente 8
+Estacao 4 -> Cliente 22
+Estacao 3 -> Cliente 74
+Estacao 2 -> Cliente 7
+Estacao 5 -> Cliente 55
+Estacao 2 -> Cliente 4
+Estacao 5 -> Cliente 58
+Estacao 5 -> Cliente 57
+Estacao 3 -> Cliente 73
+Estacao 1 -> Cliente 99
+Estacao 3 -> Cliente 75
+Estacao 1 -> Cliente 87
+Estacao 6 -> Cliente 46
+Estacao 2 -> Cliente 14
+Estacao 3 -> Cliente 71
+Estacao 2 -> Cliente 15
+Estacao 4 -> Cliente 36
+Estacao 5 -> Cliente 62
+Estacao 5 -> Cliente 60
+Estacao 2 -> Cliente 9
+Estacao 3 -> Cliente 78
+Estacao 5 -> Cliente 54
+Estacao 3 -> Cliente 76
+Estacao 4 -> Cliente 23
+Estacao 4 -> Cliente 21
+Estacao 1 -> Cliente 112
+Estacao 2 -> Cliente 10
+Estacao 1 -> Cliente 111
+Estacao 1 -> Cliente 86
+Estacao 6 -> Cliente 42
+Estacao 1 -> Cliente 119
+Estacao 1 -> Cliente 93
+Estacao 2 -> Cliente 13
+Estacao 3 -> Cliente 80
+
+=== Soma dos tempos de voo por estacao ===
+Estacao 1: 281.03
+Estacao 2: 249.47
+Estacao 3: 258.99
+Estacao 4: 215.96
+Estacao 5: 197.77
+Estacao 6: 192.11
+
+=== Rotas dos caminhoes ===
+No 0 representa o deposito, nos positivos representam clientes e nos negativos representam estacoes (por exemplo, -1 e a estacao 1).
+Caminhao 1: 0 -> 105 -> 1 -> 109 -> 97 -> 98 -> 79 -> 37 -> 51 -> 94 -> 0 | distancia: 315.80
+Caminhao 2: 0 -> -3 -> 116 -> 45 -> 68 -> 83 -> 91 -> 88 -> 85 -> 0 | distancia: 301.46
+Caminhao 3: 0 -> 114 -> -5 -> 64 -> 29 -> 17 -> 27 -> 20 -> 16 -> 19 -> 0 | distancia: 297.18
+Caminhao 4: 0 -> 120 -> 11 -> -2 -> 12 -> 118 -> 115 -> 25 -> 81 -> 113 -> 90 -> 104 -> 102 -> 0 | distancia: 310.77
+Caminhao 5: 0 -> 24 -> 30 -> -4 -> 33 -> 28 -> 34 -> 50 -> 35 -> 117 -> 82 -> 0 | distancia: 295.92
+Caminhao 6: 0 -> 110 -> 52 -> 66 -> 63 -> 70 -> 67 -> 0 | distancia: 215.00
+Caminhao 7: 0 -> 106 -> -1 -> 84 -> 108 -> -6 -> 43 -> 59 -> 65 -> 44 -> 47 -> 103 -> 107 -> 89 -> 96 -> 18 -> 0 | distancia: 300.98
+
+Makespan inicial (heuristica): 1443.32
+Makespan final: 315.80
+Melhora sobre a heuristica: 78.12%
+
