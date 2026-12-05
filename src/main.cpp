@@ -5,6 +5,7 @@
 #include "../include/heuristica.hpp"
 #include "../include/execUnica.hpp"
 #include "../include/ils/mainILS.hpp"
+#include "../include/simulatedAnnealing/mainSA.hpp"
 
 int main() {
     std::string caminhoArquivo;
@@ -47,9 +48,7 @@ int main() {
             // Vai para mainILS
             return executarILS(caminhoArquivo, instancia, inicial, velocidadeDrone, dronesPorEstacao);
         case 2:
-            // Vai pro outro algoritmo (TROCAR!!!!!)
-            std::cout << "Outro algoritmo ainda nao implementado.\n";
-            return 0;
+            return executarSA(caminhoArquivo, instancia, inicial, velocidadeDrone, dronesPorEstacao);
         default:
             return 1;
     }

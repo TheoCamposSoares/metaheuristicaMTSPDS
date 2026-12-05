@@ -2,6 +2,8 @@
 *.exe
 mTSP-DS
 mTSP-DS.exe
+*.ps1
 
 # Ignorar pasta .vscode 
 .vscode/
+build/
