@@ -6,6 +6,7 @@
 #include <unordered_set>
 #include <vector>
 #include <unordered_map>
+#include <utility>
 
 double calcularDistancia(const Coordenada& a, const Coordenada& b) {
     double dx = a.x - b.x;

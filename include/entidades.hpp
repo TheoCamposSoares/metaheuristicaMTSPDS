@@ -2,6 +2,7 @@
 #define ENTIDADES_HPP
 #include <string>
 #include <vector>
+#include <utility>
 
 struct Coordenada {
     float x;
