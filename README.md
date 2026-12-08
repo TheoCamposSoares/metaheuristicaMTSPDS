@@ -56,7 +56,7 @@ Compilador `g++` com suporte ao padrão C++17 ou superior.
 Compile manualmente via terminal executando:
 
 ```bash
-g++ -std=c++17 -Wall -Wextra -pedantic -Iinclude -Iinclude/simulatedAnnealing src/execUnica.cpp src/leitorArquivos.cpp src/main.cpp src/relatorio.cpp src/heuristica/heuristica.cpp src/ils/ils.cpp src/ils/mainILS.cpp src/simulatedAnnealing/mainSA.cpp src/simulatedAnnealing/simulatedAnnealing.cpp -o mtspds.exe
+g++ -std=c++17 -Wall -Wextra -pedantic -Iinclude -Iinclude/simulatedAnnealing src/execUnica.cpp src/leitorArquivos.cpp src/main.cpp src/relatorio.cpp src/heuristica/heuristica.cpp src/ils/ils.cpp src/ils/mainILS.cpp src/simulatedAnnealing/mainSA.cpp src/simulatedAnnealing/simulatedAnnealing.cpp -o mtspds
 ```
 
 Ou, na pasta raiz do repositório, utilize o `Makefile` incluído para compilar o projeto:
